@@ -47,7 +47,7 @@ public:
 
 private:
   std::unique_ptr<Directory> koren_;
-  Directory* tekDir_ = nullptr; // cwd, только по-русски (ну почти)
+  Directory* tekDir_ = nullptr; // cwd
 
   std::string prompt() const {
     return pathOf(tekDir_) + ">";
